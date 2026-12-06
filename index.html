@@ -5,17 +5,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Portfólio profissional de Otávio Molina. Marketing, social media e audiovisual.">
+
   <title>Otávio Molina | Marketing & Criatividade</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <style>
     :root {
       --bg: #111310;
       --card: #1b1e19;
-      --green: #4e92e0;
+      --blue: #4e92e0;
       --white: #f5f5f0;
       --gray: #a0a49a;
       --border: #30342c;
@@ -45,6 +47,8 @@
       margin: auto;
     }
 
+    /* MENU */
+
     header {
       position: sticky;
       top: 0;
@@ -68,7 +72,7 @@
     }
 
     .logo span {
-      color: var(--green);
+      color: var(--blue);
     }
 
     .menu {
@@ -80,8 +84,10 @@
     }
 
     .menu a:hover {
-      color: var(--green);
+      color: var(--blue);
     }
+
+    /* INÍCIO */
 
     .hero {
       min-height: 650px;
@@ -92,8 +98,8 @@
 
     .tag {
       display: inline-block;
-      color: var(--green);
-      border: 1px solid #53683e;
+      color: var(--blue);
+      border: 1px solid var(--blue);
       border-radius: 30px;
       padding: 7px 15px;
       font-size: 12px;
@@ -110,7 +116,7 @@
     }
 
     h1 span {
-      color: var(--green);
+      color: var(--blue);
     }
 
     .hero p {
@@ -120,9 +126,11 @@
       font-size: 17px;
     }
 
+    /* BOTÕES */
+
     .button {
       display: inline-block;
-      background: var(--green);
+      background: var(--blue);
       color: #151910;
       padding: 14px 24px;
       border-radius: 5px;
@@ -132,7 +140,7 @@
 
     .button:hover {
       transform: translateY(-4px);
-      background: #d0ff94;
+      background: #367bc9;
     }
 
     .outline {
@@ -142,13 +150,20 @@
       margin-left: 10px;
     }
 
+    .outline:hover {
+      border-color: var(--blue);
+      background: transparent;
+    }
+
+    /* SEÇÕES */
+
     section {
       padding: 90px 0;
       border-top: 1px solid var(--border);
     }
 
     .section-label {
-      color: var(--green);
+      color: var(--blue);
       font-size: 12px;
       letter-spacing: 3px;
       font-weight: 700;
@@ -161,6 +176,8 @@
       margin-bottom: 30px;
       line-height: 1.15;
     }
+
+    /* SOBRE */
 
     .about-grid {
       display: grid;
@@ -186,7 +203,7 @@
     }
 
     .about-card h3 {
-      color: var(--green);
+      color: var(--blue);
       font-size: 22px;
       margin-bottom: 12px;
     }
@@ -195,6 +212,8 @@
       color: var(--gray);
       font-size: 14px;
     }
+
+    /* ATUAÇÃO */
 
     .grid {
       display: grid;
@@ -211,12 +230,12 @@
     }
 
     .service:hover {
-      border-color: var(--green);
+      border-color: var(--blue);
       transform: translateY(-5px);
     }
 
     .service .number {
-      color: var(--green);
+      color: var(--blue);
       font-size: 13px;
       margin-bottom: 22px;
     }
@@ -231,6 +250,8 @@
       font-size: 14px;
     }
 
+    /* HABILIDADES */
+
     .skills {
       display: flex;
       flex-wrap: wrap;
@@ -243,12 +264,15 @@
       border-radius: 5px;
       color: var(--gray);
       font-size: 14px;
+      transition: .3s;
     }
 
     .skill:hover {
-      color: var(--green);
-      border-color: var(--green);
+      color: var(--blue);
+      border-color: var(--blue);
     }
+
+    /* PROJETOS */
 
     .projects {
       display: grid;
@@ -261,6 +285,12 @@
       border: 1px solid var(--border);
       border-radius: 10px;
       overflow: hidden;
+      transition: .3s;
+    }
+
+    .project:hover {
+      border-color: var(--blue);
+      transform: translateY(-5px);
     }
 
     .project img {
@@ -268,7 +298,7 @@
       height: 230px;
       object-fit: cover;
       display: block;
-      background: #252a21;
+      background: var(--blue);
     }
 
     .project-info {
@@ -286,10 +316,12 @@
 
     .project-info span {
       display: inline-block;
-      color: var(--green);
+      color: var(--blue);
       font-size: 12px;
       margin-top: 14px;
     }
+
+    /* CONTATO */
 
     .contact-box {
       background: var(--card);
@@ -305,12 +337,36 @@
       max-width: 500px;
     }
 
+    .contact-buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .contact-buttons .button {
+      margin: 0;
+    }
+
+    .whatsapp {
+      background: #25D366;
+      color: #102016;
+    }
+
+    .whatsapp:hover {
+      background: #1ebe5d;
+    }
+
+    /* RODAPÉ */
+
     footer {
       padding: 30px 0;
       text-align: center;
       color: var(--gray);
       font-size: 13px;
     }
+
+    /* RESPONSIVIDADE */
 
     @media(max-width: 750px) {
       .menu {
@@ -342,14 +398,21 @@
         display: none;
       }
 
-      .outline {
-        margin: 10px 0 0;
+      .contact-buttons {
+        flex-direction: column;
+      }
+
+      .contact-buttons .button {
+        width: 100%;
       }
     }
+
   </style>
 </head>
 
 <body>
+
+  <!-- MENU -->
 
   <header>
     <div class="container">
@@ -368,8 +431,12 @@
   </header>
 
   <main>
+
+    <!-- INÍCIO -->
+
     <section class="hero" id="inicio">
       <div class="container">
+
         <span class="tag">PORTFÓLIO PROFISSIONAL • MARKETING</span>
 
         <h1>
@@ -385,13 +452,19 @@
 
         <a href="#projetos" class="button">Conheça meu trabalho ↗</a>
         <a href="#contato" class="button outline">Entre em contato</a>
+
       </div>
     </section>
 
+    <!-- SOBRE MIM -->
+
     <section id="sobre">
       <div class="container">
-        <div class="section-label">01 / SOBRE MIM</div>
+
+        <div class="section-label">SOBRE MIM</div>
+
         <div class="about-grid">
+
           <div>
             <h2>Criatividade com propósito e estratégia.</h2>
 
@@ -414,25 +487,34 @@
 
           <div class="about-card">
             <h3>Meu propósito</h3>
+
             <p>
               Criar comunicações relevantes, desenvolver ideias
               criativas e contribuir para o crescimento e
               posicionamento de marcas.
             </p>
           </div>
+
         </div>
       </div>
     </section>
 
+    <!-- ÁREAS DE ATUAÇÃO -->
+
     <section id="servicos">
       <div class="container">
-        <div class="section-label">02 / ÁREAS DE ATUAÇÃO</div>
+
+        <div class="section-label">ÁREAS DE ATUAÇÃO</div>
+
         <h2>O que eu faço.</h2>
 
         <div class="grid">
+
           <article class="service">
-            <div class="number">01 — ESTRATÉGIA</div>
+            <div class="number">ESTRATÉGIA</div>
+
             <h3>Marketing Digital</h3>
+
             <p>
               Planejamento de campanhas, estratégias de comunicação
               e ações para fortalecer a presença digital das marcas.
@@ -440,8 +522,10 @@
           </article>
 
           <article class="service">
-            <div class="number">02 — CONTEÚDO</div>
+            <div class="number">CONTEÚDO</div>
+
             <h3>Social Media</h3>
+
             <p>
               Planejamento de publicações, criação de artes,
               gerenciamento de redes sociais e acompanhamento
@@ -450,23 +534,31 @@
           </article>
 
           <article class="service">
-            <div class="number">03 — AUDIOVISUAL</div>
+            <div class="number">AUDIOVISUAL</div>
+
             <h3>Edição de Vídeos</h3>
+
             <p>
               Edição e produção de conteúdos audiovisuais
               para comunicação, divulgação e redes sociais.
             </p>
           </article>
+
         </div>
       </div>
     </section>
 
+    <!-- HABILIDADES -->
+
     <section id="habilidades">
       <div class="container">
-        <div class="section-label">03 / HABILIDADES</div>
+
+        <div class="section-label">HABILIDADES</div>
+
         <h2>Conhecimentos e competências.</h2>
 
         <div class="skills">
+
           <span class="skill">Marketing Digital</span>
           <span class="skill">Planejamento de campanhas</span>
           <span class="skill">Social Media</span>
@@ -476,81 +568,110 @@
           <span class="skill">Redes sociais</span>
           <span class="skill">Análise de métricas</span>
           <span class="skill">Comunicação</span>
+
         </div>
       </div>
     </section>
 
+    <!-- PROJETOS -->
+
     <section id="projetos">
       <div class="container">
-        <div class="section-label">04 / PORTFÓLIO</div>
+
+        <div class="section-label">PORTFÓLIO</div>
+
         <h2>Projetos e trabalhos.</h2>
 
         <div class="projects">
 
           <article class="project">
-            <img src="https://placehold.co/700x450/252a21/b9f56a?text=Projeto+01"
-                 alt="Imagem ilustrativa de projeto de marketing">
+
+            <img
+              src="https://placehold.co/700x450/252a21/4e92e0?text=Projeto+01"
+              alt="Imagem ilustrativa de projeto de marketing">
 
             <div class="project-info">
               <h3>Campanhas de Marketing</h3>
+
               <p>
                 Espaço para apresentar campanhas, planejamento
                 estratégico e materiais desenvolvidos.
               </p>
+
               <span>MARKETING DIGITAL</span>
             </div>
+
           </article>
 
           <article class="project">
-            <img src="https://placehold.co/700x450/252a21/b9f56a?text=Projeto+02"
-                 alt="Imagem ilustrativa de projeto de social media">
+
+            <img
+              src="https://placehold.co/700x450/252a21/4e92e0?text=Projeto+02"
+              alt="Imagem ilustrativa de projeto de social media">
 
             <div class="project-info">
               <h3>Social Media</h3>
+
               <p>
                 Espaço para apresentar artes, publicações
                 e estratégias de redes sociais.
               </p>
+
               <span>CRIAÇÃO DE CONTEÚDO</span>
             </div>
+
           </article>
 
           <article class="project">
-            <img src="https://placehold.co/700x450/252a21/b9f56a?text=Projeto+03"
-                 alt="Imagem ilustrativa de projeto audiovisual">
+
+            <img
+              src="https://placehold.co/700x450/252a21/4e92e0?text=Projeto+03"
+              alt="Imagem ilustrativa de projeto audiovisual">
 
             <div class="project-info">
               <h3>Produção Audiovisual</h3>
+
               <p>
                 Espaço para apresentar vídeos editados,
                 produções e trabalhos audiovisuais.
               </p>
+
               <span>EDIÇÃO DE VÍDEO</span>
             </div>
+
           </article>
 
           <article class="project">
-            <img src="https://placehold.co/700x450/252a21/b9f56a?text=Projeto+04"
-                 alt="Imagem ilustrativa de projeto de conteúdo">
+
+            <img
+              src="https://placehold.co/700x450/252a21/4e92e0?text=Projeto+04"
+              alt="Imagem ilustrativa de projeto de conteúdo">
 
             <div class="project-info">
               <h3>Planejamento de Conteúdo</h3>
+
               <p>
                 Espaço para apresentar calendários editoriais,
                 ideias e estratégias de comunicação.
               </p>
+
               <span>ESTRATÉGIA DIGITAL</span>
             </div>
+
           </article>
 
         </div>
       </div>
     </section>
 
+    <!-- CONTATO -->
+
     <section id="contato">
       <div class="container">
+
         <div class="contact-box">
-          <div class="section-label">05 / VAMOS CONVERSAR?</div>
+
+          <div class="section-label">VAMOS CONVERSAR?</div>
 
           <h2>Vamos criar algo incrível?</h2>
 
@@ -559,19 +680,37 @@
             conexões profissionais. Entre em contato!
           </p>
 
-          <!-- SUBSTITUA PELO E-MAIL DO OTÁVIO -->
-          <a href="mailto:SEUEMAIL@EMAIL.COM" class="button">
-            Fale comigo ↗
-          </a>
+          <div class="contact-buttons">
+
+            <a
+              href="mailto:otaviogmolina@gmail.com"
+              class="button">
+              E-mail ↗
+            </a>
+
+            <a
+              href="https://wa.me/5522999906648?text=Ol%C3%A1%2C%20Ot%C3%A1vio!%20Conheci%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20com%20voc%C3%AA."
+              class="button whatsapp"
+              target="_blank"
+              rel="noopener noreferrer">
+              WhatsApp ↗
+            </a>
+
+          </div>
         </div>
       </div>
     </section>
+
   </main>
+
+  <!-- RODAPÉ -->
 
   <footer>
     <div class="container">
+
       © <span id="year"></span> Otávio Molina.
       Todos os direitos reservados.
+
     </div>
   </footer>
 
